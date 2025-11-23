@@ -1,0 +1,10 @@
+asgiref==3.10.0
+boto3==1.40.71
+botocore==1.40.71
+Django==5.2.7
+django-environ==0.12.0
+mysqlclient==2.2.7
+python-dotenv==1.2.1
+pytz==2025.2
+sqlparse==0.5.3
+tzdata==2025.2
